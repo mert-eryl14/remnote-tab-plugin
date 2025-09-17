@@ -1,0 +1,89 @@
+/* style.css */
+.tabs-container {
+  display: flex;
+  align-items: center;
+  padding: 4px 8px;
+  background-color: var(--color-background-secondary); /* Passt sich dem Remnote-Theme an */
+  border-bottom: 1px solid var(--color-border);
+  font-family: sans-serif;
+  user-select: none;
+  height: 100%;
+  overflow-x: auto; /* Erlaubt horizontales Scrollen, falls viele Tabs offen sind */
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px;
+  margin-right: 4px;
+  border: 1px solid var(--color-border);
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  background-color: var(--color-background-tertiary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  max-width: 170px;
+  flex-shrink: 0; /* Verhindert, dass Tabs schrumpfen */
+}
+
+.tab:hover {
+  background-color: var(--color-background-hover);
+}
+
+.tab.active {
+  background-color: var(--color-background-primary);
+  border-color: var(--color-border);
+  position: relative;
+  color: var(--color-primary);
+  z-index: 2;
+}
+
+.tab-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.close-tab-btn {
+  margin-left: 8px;
+  width: 18px;
+  height: 18px;
+  border: none;
+  background: transparent;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--color-font-tertiary);
+  flex-shrink: 0;
+}
+
+.close-tab-btn:hover {
+  background-color: var(--color-background-hover);
+  color: var(--color-font-primary);
+}
+
+.add-tab-btn {
+  background-color: transparent;
+  border: 1px dashed var(--color-border);
+  color: var(--color-font-tertiary);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.add-tab-btn:hover {
+  background-color: var(--color-background-hover);
+  color: var(--color-font-primary);
+}

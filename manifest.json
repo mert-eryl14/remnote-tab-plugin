@@ -1,0 +1,16 @@
+{
+  "manifestVersion": 1,
+  "id": "YOUR_PLUGIN_ID",
+  "name": "YOUR_PLUGIN_NAME",
+  "author": "YOUR_NAME",
+  "repoUrl": "https://github.com/mert-eryl14/remnote-tab-plugin.git",
+  "description": "A brief description of what your plugin does.",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "requiredScopes": [],
+  "enableOnMobile": true,
+  "requestNative": false
+}
